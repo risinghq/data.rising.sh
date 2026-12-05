@@ -123,7 +123,7 @@ export function matchResult(match: Match): MatchResult | null {
   };
 }
 
-export interface SeasonOutcome {
+interface SeasonOutcome {
   clausuraWinner: string;
   champion: string;
   relegated: string[];

@@ -37,7 +37,7 @@ export interface PlannedAct extends ActBase {
 
 export type Act = HeldAct | PlannedAct;
 
-export interface Comparison {
+interface Comparison {
   label: string;
   figure: number;
   attribution: string;
@@ -60,7 +60,7 @@ export interface AsistenciaData extends EventBase {
   comparison?: Comparison[];
 }
 
-export interface WikiSource {
+interface WikiSource {
   outlet: string;
   url: string;
   archive?: string;
@@ -75,7 +75,7 @@ export interface Tournament {
   source: WikiSource;
 }
 
-export interface Team {
+interface Team {
   id: string;
   name: string;
 }
@@ -98,7 +98,7 @@ interface MatchBase {
   referee?: string;
 }
 
-export type CardColour = "yellow" | "red";
+type CardColour ="yellow" | "red";
 
 export interface TimedEvent {
   minute: number;
@@ -113,7 +113,7 @@ export interface CardEvent {
   colour: CardColour;
 }
 
-export interface Score {
+interface Score {
   home: number;
   away: number;
 }
@@ -170,7 +170,7 @@ export interface Claim {
   source: Source;
 }
 
-export interface Figure {
+interface Figure {
   amount: number;
   source: Source;
   claims?: Claim[];
@@ -215,7 +215,7 @@ export interface ReleasedFilm extends FilmBase {
   worldwide: Figure;
 }
 
-export interface UnreleasedFilm extends FilmBase {
+interface UnreleasedFilm extends FilmBase {
   status: "unreleased";
 }
 

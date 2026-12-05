@@ -24,7 +24,7 @@ export interface TeamForecast {
   relegation: number;
 }
 
-export interface SimulationResult {
+interface SimulationResult {
   matches: MatchForecast[];
   teams: TeamForecast[];
 }

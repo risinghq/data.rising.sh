@@ -1,4 +1,4 @@
-export interface MatchInput {
+interface MatchInput {
   home: string;
   away: string;
   homeGoals: number;

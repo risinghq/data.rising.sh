@@ -13,7 +13,7 @@ export interface Standing {
   pointsPerMatch: number;
 }
 
-export interface KeyFigures {
+interface KeyFigures {
   held: number;
   total: number;
   goals: number;
@@ -201,7 +201,7 @@ export function currentRounds(event: TemporadaData, tournament: string): Set<num
   return open;
 }
 
-export interface Trend {
+interface Trend {
   slopePerKm: number;
   intercept: number;
 }
