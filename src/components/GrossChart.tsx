@@ -13,7 +13,7 @@ const H = 100;
 /** Year labels are mono text of fixed size, so at most this many fit under the plot on a phone. */
 const MAX_YEAR_LABELS = 8;
 
-export interface GrossPoint {
+interface GrossPoint {
   title: string;
   originalTitle: string;
   release: string;

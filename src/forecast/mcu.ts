@@ -84,7 +84,7 @@ function ridge(rows: { x: number[]; y: number }[]): number[] {
   return solve(xtx, xty);
 }
 
-export interface OpeningFit {
+interface OpeningFit {
   coefficients: number[];
   center: number;
 }
@@ -207,7 +207,7 @@ const rangeOf = (sorted: number[]) => ({
   high: Math.round(quantile(sorted, 1 - tail)),
 });
 
-export interface BacktestRow {
+interface BacktestRow {
   film: string;
   figure: FigureKey;
   actual: number;
@@ -280,7 +280,7 @@ export function backtest(films: McuFilm[]): BacktestResult {
   };
 }
 
-export interface Threshold {
+interface Threshold {
   id: string;
   usd: number;
 }
@@ -309,7 +309,7 @@ export const methodsOf = (snapshot: Pick<McuSnapshot, "basis">) =>
       ? { opening: "model" as const, worldwide: "model" as const }
       : snapshot.basis;
 
-export interface Forecast {
+interface Forecast {
   predictions: Record<FigureKey, { point: number; low: number; high: number }>;
   probabilities: {
     seed: number;
@@ -328,7 +328,7 @@ const probabilitiesOf = (draws: number[], thresholds: Threshold[]) => ({
   })),
 });
 
-export interface WorldwideForecast {
+interface WorldwideForecast {
   worldwide: { point: number; low: number; high: number };
   probabilities: Forecast["probabilities"];
 }

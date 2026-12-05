@@ -15,7 +15,7 @@ export const realAmount = (amount: number, film: Film, cpi: CpiData, baseYear?: 
 export const realWorldwide = (film: ReleasedFilm, cpi: CpiData) =>
   realAmount(film.worldwide.amount, film, cpi);
 
-export interface TaquillaFigures {
+interface TaquillaFigures {
   released: number;
   total: number;
   worldwide: number;

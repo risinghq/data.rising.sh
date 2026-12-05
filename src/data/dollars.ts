@@ -3,7 +3,7 @@ const UNITS: Record<string, number> = { million: 1e6, billion: 1e9, millones: 1e
 const MONEY =
   /\$\s*([\d,]+(?:\.\d+)?)(?:\s*(?:–|to|and)\s*\$?\s*([\d,]+(?:\.\d+)?))?\s*(million|billion|millones)?\b/g;
 
-export interface WrittenAmounts {
+interface WrittenAmounts {
   values: number[];
   precision: number[];
   text: string;

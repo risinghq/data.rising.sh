@@ -1,6 +1,6 @@
 import type { AsistenciaData, HeldAct, PlannedAct } from "./types.ts";
 
-export interface Range {
+interface Range {
   low: number;
   central: number;
   high: number;
