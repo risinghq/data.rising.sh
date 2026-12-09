@@ -4,3 +4,10 @@ node = "26.14.0"
 
 [tasks.check]
 run = "bun run check"
+depends = ["check:browser"]
+
+# Loads the home page from the dev server in a headless Chrome and fails on a
+# failed request, a console error, an uncaught exception or sideways scroll at
+# 390px. cap verify runs it; CI has no cap and runs the package scripts.
+[tasks."check:browser"]
+run = "cap browser check --serve 'bun run dev' 'http://localhost:{port}/'"
