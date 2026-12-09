@@ -12,7 +12,15 @@ const types: Record<string, string> = {
   ".csv": "text/csv; charset=utf-8",
 };
 
-const server = await createServer({ root, appType: "custom" });
+// A PORT from the environment is a port the caller reserved, as
+// `cap browser check --serve` does, so taking another one would serve a page
+// nobody reads.
+const port = process.env.PORT ? Number(process.env.PORT) : undefined;
+const server = await createServer({
+  root,
+  appType: "custom",
+  server: { port, strictPort: port !== undefined },
+});
 
 server.middlewares.use(async (req, res, next) => {
   const path = new URL(req.url ?? "/", "http://localhost").pathname;
