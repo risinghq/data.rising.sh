@@ -39,7 +39,7 @@ export function Document(props: { meta: Meta; stylesheet: string; children: JSX.
         <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
         <link rel="stylesheet" href={props.stylesheet} />
       </head>
-      <body>
+      <body class="site">
         <header class="site-header">
           <div class="page">
             <a class="brand" href="/" aria-label={SITE_NAME}>

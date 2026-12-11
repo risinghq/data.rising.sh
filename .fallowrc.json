@@ -2,7 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/fallow-rs/fallow/main/schema.json",
   "entry": ["scripts/**/*.ts", "test/render-*.ts"],
   "ignoreDependencies": ["@fontsource-variable/source-serif-4"],
-  "ignorePatterns": ["src/*.css"],
+  "ignorePatterns": ["src/**/*.css"],
   "rules": {
     "unused-exports": "error",
     "unused-files": "error",
