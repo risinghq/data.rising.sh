@@ -4,6 +4,8 @@
   /* Cobalt, the ink of grid-paper notebooks: red would read as loss on neutral
      highlights. */
   --hue: 265;
+  /* Greys carry the cobalt too, like ruled paper. */
+  --tint: 1;
 
   --font-body: "Source Serif 4 Variable", Georgia, serif;
   --font-display: var(--font-body);
