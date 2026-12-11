@@ -1,82 +1,32 @@
+/* Cifras on the shared risinghq theme (lib/risinghq/theme): its own type and
+   hue. Every token not set here comes from the theme. */
 :root {
-  color-scheme: light dark;
+  /* Cobalt, the ink of grid-paper notebooks: red would read as loss on neutral
+     highlights. */
+  --hue: 265;
 
-  --font-serif: "Source Serif 4 Variable", Georgia, serif;
+  --font-body: "Source Serif 4 Variable", Georgia, serif;
+  --font-display: var(--font-body);
   --font-mono: "Departure Mono", ui-monospace, monospace;
 
-  /* Departure Mono is drawn on an 11 px grid, so its sizes are multiples of 11 px. */
+  /* The serif reads a step larger than the theme's sans sizes. */
+  --text-sm: 0.9375rem;
+  --text-base: 1.125rem;
+  --text-2xl: 2.25rem;
+
+  /* A dense data page: a narrower frame and tighter sections than the theme. */
+  --page-width: 72rem;
+  --section-gap: var(--space-16);
+
+  /* Departure Mono is drawn on an 11 px grid. */
   --mono-sm: 0.6875rem;
   --mono-md: 0.8125rem;
   --mono-lg: 1.375rem;
-
-  --text-sm: 0.9375rem;
-  --text-base: 1.125rem;
-  --text-lg: 1.375rem;
-  --text-xl: 2.25rem;
-
-  --tracking-label: 0.1em;
-
-  --leading-body: 1.55;
-  --leading-heading: 1.15;
+  --tracking-caps: 0.1em;
   --leading-table: 1.4;
 
-  --space-1: 0.25rem;
-  --space-2: 0.5rem;
-  --space-3: 0.75rem;
-  --space-4: 1rem;
-  --space-6: 1.5rem;
-  --space-8: 2rem;
-  --space-12: 3rem;
-  --space-16: 4rem;
-
-  --page-width: 72rem;
-  --prose-width: 38rem;
-  --page-margin: var(--space-4);
-  --section-gap: var(--space-16);
-
-  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
-  --duration-fast: 120ms;
-
-  --ink-rgb: 0 0 0;
-  --paper: #fbfbfb;
-  /* Cobalt, the ink of grid-paper notebooks: red would read as loss on neutral highlights.
-     6.2:1 on the paper. */
-  --accent: #2a52d6;
   --grid-size: 16px;
-
-  --ink: rgb(var(--ink-rgb) / 0.8);
-  --ink-60: rgb(var(--ink-rgb) / 0.6);
-  --ink-50: rgb(var(--ink-rgb) / 0.5);
-  --ink-25: rgb(var(--ink-rgb) / 0.25);
-  --ink-10: rgb(var(--ink-rgb) / 0.1);
-  --ink-5: rgb(var(--ink-rgb) / 0.05);
-  --ink-4: rgb(var(--ink-rgb) / 0.04);
-
-  --rule: var(--ink-10);
-  --rule-strong: var(--ink-25);
-  --accent-soft: color-mix(in srgb, var(--accent) 14%, transparent);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --ink-rgb: 255 255 255;
-    --paper: #121212;
-    /* 7.2:1 on the dark paper. */
-    --accent: #7c9cff;
-    --ink-4: rgb(var(--ink-rgb) / 0.05);
-  }
-}
-
-@media (min-width: 40rem) {
-  :root {
-    --page-margin: var(--space-6);
-  }
-}
-
-@media (min-width: 64rem) {
-  :root {
-    --page-margin: var(--space-8);
-  }
+  --grid-line: color-mix(in oklch, var(--fg) 5%, transparent);
 }
 
 @media (max-width: 39.99rem) {
